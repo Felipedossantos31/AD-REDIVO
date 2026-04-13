@@ -1,3 +1,5 @@
+// Felipe dos Santos Evangelista
+
 
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, Alert } from 'react-native';
